@@ -1,0 +1,1517 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+.NavBar-container{
+    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    padding: 0px 10px;
+    
+}
+.LogoTop{
+    width: 250px;
+    height: 50px;
+}
+.NavBar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: #21502c;
+}
+ul{
+    font-weight: bolder;
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    gap: 50px;
+}
+.Login{
+    width:  90px;
+    height: 40px;
+    border: none;
+    color: #ffffff;
+    background-color: #f55d98;
+    border-radius: 8%;
+}
+.TopNavButton {
+    display: flex;
+   justify-content:flex-end;
+   align-items: center;
+}
+
+/* herosection */
+
+.HeroSection-container {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.HeroClass {
+    width: 100vw;
+    height: 100vh;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), url('./images/herosection.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.HeroOverlayContent {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    position:absolute;
+    line-height: 1.8;
+}
+.HeroTextMain{
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+}
+.HeroP{
+    font-size: 30px;
+}   
+.HeroSecBtn{
+    width:  150px;
+    height: 50px;
+    border: none;
+    color: #ffffff;
+    background-color: #f55d98;
+    border-radius: 10%;
+    border: none;
+    margin-top: 20px;
+    font-family: 'Lato', sans-serif;
+}
+.SectionTitle{
+    text-align: center;
+    font-family:'Playfair Display', serif ;
+    font-size: 40px;
+    color:#21502c ;
+}
+
+/* Services Section */
+.Services-Container{
+    margin: 0 auto;
+    padding: 2rem 1rem;
+
+}
+.SectionSub{
+    text-align: center;
+    font-family:serif ;
+    font-size: 20px;
+    color:#333 ;
+    margin: 10px 0 30px 0;
+}
+.ServicesCards{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    padding: 2rem 0;
+}
+.ServiceCard {
+    background-color: #ffffff;
+    border: 1px solid #dce5dd;
+    border-radius: 16px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+.ServiceCard:hover {
+    transform: translateY(-5px);
+}
+
+.ServiceCard img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.ServiceCard h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #21502c;
+}
+
+.ServiceCard p {
+    font-family:serif;
+    font-size: 15px;
+    margin: 10px 0 20px;
+    color: #333;
+}
+
+.ServicesBtn {
+    padding: 10px 20px;
+    background-color: #f55d98;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Lato', sans-serif;
+    cursor: pointer;
+    align-self: center;
+    margin-top: auto;
+}
+
+.ServicesBtn:hover {
+    background-color: #e44d88;
+}
+/* Review Section */
+
+.ReviewContainer{
+    padding: 40px 20px;
+    background-color: #f0f8f5;
+    text-align: center;
+}
+.ReviewSection{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 30px;
+}
+.ReviewCard{
+    background-color: white;
+    padding: 30px 25px;
+    border-radius: 25px;
+    width: 300px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Stars{
+    font-size: 22px;
+    color: #fbc02d;
+    margin-bottom: 15px;
+}
+.ReviewCard p {
+    font-size: 22px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+.ReviewCard h3{
+    font-weight: bold;
+    font-size: 16px;
+    color: #000;
+    margin-top: auto;
+}
+/*  Footer Section */
+.FooterContainer{
+    background-color: #1f1f1f;
+    color: #ccc;
+    padding: 25px 20px;
+    text-align: center;
+    font-family: Sans-serif;
+}
+.FooterContent{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.FooterLinks a {
+    color: #4CAF50;
+    margin: 0px 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+.FooterLinks a:hover{
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* About US Page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+/* Navigation Bar Styles */
+.NavBar-container{
+    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    padding: 0px 10px;
+}
+
+.LogoTop{
+    width: 250px;
+    height: 50px;
+}
+
+.NavBar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: #21502c;
+}
+ul{
+    font-weight: bolder;
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    gap: 50px;
+}
+
+.Login{
+    width: 90px;
+    height: 40px;
+    border: none;
+    color: #ffffff;
+    background-color: #f55d98;
+    border-radius: 8%;
+}
+
+.TopNavButton {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+/* Hero Section */
+.HeroSection-container {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.AboutHeroClass {
+    width: 100vw;
+    height: 60vh;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ), url('./images/abouthero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.HeroOverlayContent {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    position: absolute;
+    line-height: 1.8;
+}
+
+.HeroTextMain{
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+}
+
+.HeroP{
+    font-size: 24px;
+    font-family: 'Lato', sans-serif;
+}
+
+.SectionTitle{
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #21502c;
+    margin-bottom: 20px;
+}
+
+.SectionSub{
+    text-align: center;
+    font-family: serif;
+    font-size: 20px;
+    color: #333;
+    margin: 10px 0 30px 0;
+}
+
+/* Our Story Section */
+.Story-Container {
+    padding: 80px 20px;
+    background-color: #ffffff;
+}
+
+.StoryContent {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.StoryGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.StoryText p {
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.StoryImage img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Mission & Vision Section */
+.Mission-Container {
+    padding: 80px 20px;
+    background-color: #f0f8f5;
+}
+
+.MissionCards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.MissionCard {
+    background-color: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.MissionCard:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.MissionIcon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.MissionCard h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: #21502c;
+    margin-bottom: 20px;
+}
+
+.MissionCard p {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* Team Section */
+.Team-Container {
+    padding: 80px 20px;
+    background-color: #ffffff;
+}
+
+.TeamCards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.TeamCard {
+    background-color: #fff;
+    border-radius: 20px;
+    width: 280px;
+    padding: 30px 25px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.TeamCard:hover {
+    transform: translateY(-8px);
+}
+
+.TeamCard img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 4px solid #f0f8f5;
+}
+
+.TeamCard h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #21502c;
+    margin-bottom: 8px;
+}
+
+.TeamRole {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    color: #f55d98;
+    font-weight: bold;
+    margin-bottom: 15px !important;
+}
+
+.TeamCard p {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Why Choose Us Section */
+.WhyChoose-Container {
+    padding: 80px 20px;
+    background-color: #f0f8f5;
+}
+
+.ChooseGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 50px auto 0;
+}
+
+.ChooseCard {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.ChooseCard:hover {
+    transform: translateY(-5px);
+}
+
+.ChooseIcon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.ChooseCard h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #21502c;
+    margin-bottom: 15px;
+}
+
+.ChooseCard p {
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Footer Section */
+.FooterContainer{
+    background-color: #1f1f1f;
+    color: #ccc;
+    padding: 25px 20px;
+    text-align: center;
+    font-family: Sans-serif;
+}
+
+.FooterContent{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.FooterLinks a {
+    color: #4CAF50;
+    margin: 0px 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.FooterLinks a:hover{
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Contact Us Section */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+/* Navigation Bar Styles */
+.NavBar-container{
+    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    padding: 0px 10px;
+}
+
+.LogoTop{
+    width: 250px;
+    height: 50px;
+}
+
+.NavBar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: #21502c;
+}
+
+a.active {
+    color: #f55d98;
+    font-weight: bold;
+}
+
+ul{
+    font-weight: bolder;
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    gap: 50px;
+}
+
+.Login{
+    width: 90px;
+    height: 40px;
+    border: none;
+    color: #ffffff;
+    background-color: #f55d98;
+    border-radius: 8%;
+}
+
+.TopNavButton {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+/* Hero Section */
+.HeroSection-container {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.ContactHeroClass {
+    width: 100vw;
+    height: 60vh;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ), url('./images/contacthero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.HeroOverlayContent {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    position: absolute;
+    line-height: 1.8;
+}
+
+.HeroTextMain{
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+}
+
+.HeroP{
+    font-size: 24px;
+    font-family: 'Lato', sans-serif;
+}
+
+.SectionTitle{
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #21502c;
+    margin-bottom: 20px;
+}
+
+.SectionSub{
+    text-align: center;
+    font-family: serif;
+    font-size: 20px;
+    color: #333;
+    margin: 10px 0 30px 0;
+}
+
+/* Contact Info Section */
+.ContactInfo-Container {
+    padding: 80px 20px;
+    background-color: #ffffff;
+}
+
+.ContactCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 50px auto 0;
+}
+
+.ContactCard {
+    background-color: #f0f8f5;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.ContactCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border-color: #f55d98;
+}
+
+.ContactIcon {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.ContactCard h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #21502c;
+    margin-bottom: 15px;
+}
+
+.ContactCard p {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Contact Form Section */
+.ContactForm-Container {
+    padding: 80px 20px;
+    background-color: #f0f8f5;
+}
+
+.FormContent {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.FormText .SectionTitle {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.FormText .SectionSub {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.FormFeatures {
+    margin-top: 30px;
+}
+
+.Feature {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.FeatureIcon {
+    background-color: #f55d98;
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.Feature p {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    color: #555;
+}
+
+.ContactForm {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.FormGroup {
+    margin-bottom: 25px;
+}
+
+.FormGroup label {
+    display: block;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #21502c;
+    margin-bottom: 8px;
+}
+
+.FormGroup input,
+.FormGroup select,
+.FormGroup textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.FormGroup input:focus,
+.FormGroup select:focus,
+.FormGroup textarea:focus {
+    outline: none;
+    border-color: #f55d98;
+}
+
+.FormGroup textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.CheckboxLabel {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: normal !important;
+}
+
+.CheckboxLabel input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+.SubmitBtn {
+    width: 100%;
+    padding: 18px;
+    background-color: #f55d98;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.SubmitBtn:hover {
+    background-color: #e44d88;
+}
+
+/* FAQ Section */
+.FAQ-Container {
+    padding: 80px 20px;
+    background-color: #f0f8f5;
+}
+
+.FAQList {
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.FAQItem {
+    background-color: white;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.FAQQuestion {
+    padding: 25px 30px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.FAQQuestion:hover {
+    background-color: #f9f9f9;
+}
+
+.FAQQuestion h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #21502c;
+    margin: 0;
+}
+
+.FAQToggle {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f55d98;
+    transition: transform 0.3s ease;
+}
+
+.FAQItem.active .FAQToggle {
+    transform: rotate(45deg);
+}
+
+.FAQAnswer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.FAQAnswer p {
+    padding: 0 30px 25px;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    margin: 0;
+}
+
+/* Footer Section */
+.FooterContainer{
+    background-color: #1f1f1f;
+    color: #ccc;
+    padding: 25px 20px;
+    text-align: center;
+    font-family: Sans-serif;
+}
+
+.FooterContent{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.FooterLinks a {
+    color: #4CAF50;
+    margin: 0px 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.FooterLinks a:hover{
+    color: #fff;
+    text-decoration: underline;
+}
+/* Login Page Styles */
+.Login-Container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f8f5 0%, #e8f5e8 100%);
+    padding: 40px 20px;
+}
+
+.LoginGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    min-height: 600px;
+}
+
+.LoginForm-Section {
+    padding: 60px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.LoginForm-Card {
+    width: 100%;
+    max-width: 400px;
+}
+
+.LoginTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #21502c;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.LoginSubtitle {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.LoginForm .FormGroup {
+    margin-bottom: 25px;
+}
+
+.LoginForm .FormGroup label {
+    display: block;
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #21502c;
+    margin-bottom: 8px;
+}
+
+.LoginForm .FormGroup input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.LoginForm .FormGroup input:focus {
+    outline: none;
+    border-color: #21502c;
+}
+.LoginBtn {
+    width: 100%;
+    padding: 18px;
+    background-color: #f55d98;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.LoginBtn:hover {
+    background-color: #e44d88;
+}
+
+.LoginFooter {
+    text-align: center;
+}
+
+.LoginFooter p {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: #666;
+}
+
+.RegisterLink {
+    color: #21502c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.RegisterLink:hover {
+    text-decoration: underline;
+}
+
+.LoginHero-Section {
+    background: linear-gradient(135deg, #21502c 0%, #21502c 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    color: white;
+}
+
+.LoginHero-Content {
+    text-align: center;
+}
+
+.LoginHero-Content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.LoginHero-Content > p {
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.LoginHero-Features {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.HeroFeature {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.FeatureIcon {
+    font-size: 24px;
+    margin-right: 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.HeroFeature p {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Registration Page Styles */
+.Register-Container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f8f5 0%, #e8f5e8 100%);
+    padding: 40px 20px;
+}
+
+.RegisterGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    min-height: 700px;
+}
+
+.RegisterForm-Section {
+    padding: 60px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.RegisterForm-Card {
+    width: 100%;
+    max-width: 500px;
+}
+
+.RegisterTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: #21502c;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.RegisterSubtitle {
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.RegisterForm .FormGroup {
+    margin-bottom: 25px;
+}
+
+.FormRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.RegisterForm .FormGroup label {
+    display: block;
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #21502c;
+    margin-bottom: 8px;
+}
+
+.RegisterForm .FormGroup input,
+.RegisterForm .FormGroup select,
+.RegisterForm .FormGroup textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.RegisterForm .FormGroup input:focus,
+.RegisterForm .FormGroup select:focus,
+.RegisterForm .FormGroup textarea:focus {
+    outline: none;
+    border-color: #f55d98;
+}
+
+.RegisterForm .FormGroup textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+.RegisterBtn {
+    width: 100%;
+    padding: 18px;
+    background-color: #f55d98;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.RegisterBtn:hover {
+    background-color: #e44d88;
+}
+
+.RegisterFooter {
+    text-align: center;
+}
+
+.RegisterFooter p {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: #666;
+}
+
+.LoginLink {
+    color: #f55d98;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.LoginLink:hover {
+    text-decoration: underline;
+}
+
+.RegisterHero-Section {
+    background: linear-gradient(135deg, #21502c 0%, #2d6b37 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    color: white;
+}
+
+.RegisterHero-Content {
+    text-align: center;
+}
+
+.RegisterHero-Content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.RegisterHero-Content > p {
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.RegisterHero-Features {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+/* Appointment Page Styles */
+.AppointmentHeroClass {
+    width: 100vw;
+    height: 50vh;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ), url('./images/appointment-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.Appointment-Container {
+    padding: 80px 20px;
+    background-color: #f0f8f5;
+}
+
+.AppointmentContent {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.AppointmentGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+    margin-top: 50px;
+    align-items: start;
+}
+
+.AppointmentForm-Section {
+    background-color: white;
+    border-radius: 20px;
+    padding: 50px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.AppointmentForm-Card {
+    width: 100%;
+}
+
+.AppointmentForm .FormGroup {
+    margin-bottom: 25px;
+}
+
+.AppointmentForm .FormGroup label {
+    display: block;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #21502c;
+    margin-bottom: 8px;
+}
+
+.AppointmentForm .FormGroup input,
+.AppointmentForm .FormGroup select,
+.AppointmentForm .FormGroup textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.AppointmentForm .FormGroup input:focus,
+.AppointmentForm .FormGroup select:focus,
+.AppointmentForm .FormGroup textarea:focus {
+    outline: none;
+    border-color: #f55d98;
+}
+
+.AppointmentForm .FormGroup textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.AppointmentForm .FormRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.AppointmentForm .CheckboxGroup {
+    margin-bottom: 20px;
+}
+
+.AppointmentBtn {
+    width: 100%;
+    padding: 20px;
+    background-color: #f55d98;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Lato', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.AppointmentBtn:hover {
+    background-color: #e44d88;
+}
+
+/* Appointment Info Section */
+.AppointmentInfo-Section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.InfoCard,
+.ServicesCard {
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.InfoCard h3,
+.ServicesCard h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #21502c;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.InfoList,
+.ServicesList {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.InfoItem,
+.ServiceItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.InfoIcon,
+.ServiceIcon {
+    font-size: 24px;
+    background-color: #f0f8f5;
+    padding: 12px;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.InfoItem h4,
+.ServiceItem h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #21502c;
+    margin-bottom: 5px;
+}
+
+.InfoItem p,
+.ServiceItem p {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.PolicyNote {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f0f8f5;
+    border-radius: 15px;
+    border-left: 4px solid #f55d98;
+}
+
+.PolicyNote h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: #21502c;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.PolicyNote p {
+    font-family: 'Lato', sans-serif;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+
+
